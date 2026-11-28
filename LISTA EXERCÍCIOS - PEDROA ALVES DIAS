@@ -1,0 +1,706 @@
+EXERCICIO 1
+import java.util.Scanner;
+
+public class Questao01 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite sua idade: ");
+        int idade = sc.nextInt();
+
+        if (idade >= 18) {
+            System.out.println("Maior de idade.");
+        } else {
+            System.out.println("Menor de idade.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 2
+import java.util.Scanner;
+
+public class Questao02 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número: ");
+        int numero = sc.nextInt();
+
+        if (numero > 0) {
+            System.out.println("O número é positivo.");
+        } else {
+            System.out.println("O número não é positivo.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 3
+import java.util.Scanner;
+
+public class Questao03 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite a nota do aluno: ");
+        double nota = sc.nextDouble();
+
+        if (nota >= 7) {
+            System.out.println("Aluno aprovado!");
+        } else {
+            System.out.println("Aluno reprovado!");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 4
+import java.util.Scanner;
+
+public class Questao04 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número: ");
+        int numero = sc.nextInt();
+
+        if (numero % 2 == 0) {
+            System.out.println("O número é par.");
+        } else {
+            System.out.println("O número é ímpar.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 5
+import java.util.Scanner;
+
+public class Questao05 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite sua idade: ");
+        int idade = sc.nextInt();
+
+        if (idade >= 16) {
+            System.out.println("Você pode votar.");
+        } else {
+            System.out.println("Você ainda não pode votar.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 6
+import java.util.Scanner;
+
+public class Questao06 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String senhaCorreta = "123456";
+
+        System.out.print("Digite a senha: ");
+        String senha = sc.nextLine();
+
+        if (senha.equals(senhaCorreta)) {
+            System.out.println("Senha correta! Acesso permitido.");
+        } else {
+            System.out.println("Senha incorreta! Acesso negado.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 7
+import java.util.Scanner;
+
+public class Questao07 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número de 1 a 7: ");
+        int dia = sc.nextInt();
+
+        switch (dia) {
+            case 1:
+                System.out.println("Domingo");
+                break;
+            case 2:
+                System.out.println("Segunda-feira");
+                break;
+            case 3:
+                System.out.println("Terça-feira");
+                break;
+            case 4:
+                System.out.println("Quarta-feira");
+                break;
+            case 5:
+                System.out.println("Quinta-feira");
+                break;
+            case 6:
+                System.out.println("Sexta-feira");
+                break;
+            case 7:
+                System.out.println("Sábado");
+                break;
+            default:
+                System.out.println("Número inválido.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 8
+import java.util.Scanner;
+
+public class Questao08 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número de 1 a 12: ");
+        int mes = sc.nextInt();
+
+        switch (mes) {
+            case 1: System.out.println("Janeiro"); break;
+            case 2: System.out.println("Fevereiro"); break;
+            case 3: System.out.println("Março"); break;
+            case 4: System.out.println("Abril"); break;
+            case 5: System.out.println("Maio"); break;
+            case 6: System.out.println("Junho"); break;
+            case 7: System.out.println("Julho"); break;
+            case 8: System.out.println("Agosto"); break;
+            case 9: System.out.println("Setembro"); break;
+            case 10: System.out.println("Outubro"); break;
+            case 11: System.out.println("Novembro"); break;
+            case 12: System.out.println("Dezembro"); break;
+            default: System.out.println("Mês inválido.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 9
+import java.util.Scanner;
+
+public class Questao09 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("1 - Cadastrar");
+        System.out.println("2 - Consultar");
+        System.out.println("3 - Sair");
+        System.out.print("Escolha uma opção: ");
+
+        int opcao = sc.nextInt();
+
+        switch (opcao) {
+            case 1:
+                System.out.println("Cadastro selecionado.");
+                break;
+            case 2:
+                System.out.println("Consulta selecionada.");
+                break;
+            case 3:
+                System.out.println("Saindo do sistema...");
+                break;
+            default:
+                System.out.println("Opção inválida.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 10
+import java.util.Scanner;
+
+public class Questao10 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite M para matutino, V para vespertino ou N para noturno: ");
+        String turno = sc.next().toUpperCase();
+
+        switch (turno) {
+            case "M":
+                System.out.println("Turno matutino.");
+                break;
+            case "V":
+                System.out.println("Turno vespertino.");
+                break;
+            case "N":
+                System.out.println("Turno noturno.");
+                break;
+            default:
+                System.out.println("Turno inválido.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 11
+import java.util.Scanner;
+
+public class Questao11 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite o primeiro número: ");
+        double n1 = sc.nextDouble();
+
+        System.out.print("Digite o segundo número: ");
+        double n2 = sc.nextDouble();
+
+        System.out.print("Escolha a operação (+, -, *, /): ");
+        char operacao = sc.next().charAt(0);
+
+        switch (operacao) {
+            case '+':
+                System.out.println("Resultado: " + (n1 + n2));
+                break;
+            case '-':
+                System.out.println("Resultado: " + (n1 - n2));
+                break;
+            case '*':
+                System.out.println("Resultado: " + (n1 * n2));
+                break;
+            case '/':
+                if (n2 != 0) {
+                    System.out.println("Resultado: " + (n1 / n2));
+                } else {
+                    System.out.println("Não é possível dividir por zero.");
+                }
+                break;
+            default:
+                System.out.println("Operação inválida.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 12
+import java.util.Scanner;
+
+public class Questao12 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite o conceito (A, B, C ou D): ");
+        String conceito = sc.next().toUpperCase();
+
+        switch (conceito) {
+            case "A":
+                System.out.println("Excelente!");
+                break;
+            case "B":
+                System.out.println("Muito bom!");
+                break;
+            case "C":
+                System.out.println("Regular.");
+                break;
+            case "D":
+                System.out.println("Insuficiente.");
+                break;
+            default:
+                System.out.println("Conceito inválido.");
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 13
+public class Questao13 {
+    public static void main(String[] args) {
+        int numero = 1;
+
+        while (numero <= 10) {
+            System.out.println(numero);
+            numero++;
+        }
+    }
+}
+EXERCICIO 14
+public class Questao14 {
+    public static void main(String[] args) {
+        int numero = 2;
+
+        while (numero <= 20) {
+            System.out.println(numero);
+            numero += 2;
+        }
+    }
+}
+EXERCICIO 15
+public class Questao15 {
+    public static void main(String[] args) {
+        int numero = 10;
+
+        while (numero >= 1) {
+            System.out.println(numero);
+            numero--;
+        }
+
+        System.out.println("Fim da contagem!");
+    }
+}
+EXERCICIO 16
+public class Questao16 {
+    public static void main(String[] args) {
+        int numero = 1;
+        int soma = 0;
+
+        while (numero <= 100) {
+            soma += numero;
+            numero++;
+        }
+
+        System.out.println("A soma dos números é: " + soma);
+    }
+}
+
+EXERCICIO 17
+import java.util.Scanner;
+
+public class Questao17 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número: ");
+        int numero = sc.nextInt();
+
+        int contador = 1;
+
+        while (contador <= 10) {
+            System.out.println(numero + " x " + contador + " = " + (numero * contador));
+            contador++;
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 18
+import java.util.Scanner;
+
+public class Questao18 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String senhaCorreta = "123456";
+        String senha = "";
+
+        while (!senha.equals(senhaCorreta)) {
+            System.out.print("Digite a senha: ");
+            senha = sc.nextLine();
+
+            if (!senha.equals(senhaCorreta)) {
+                System.out.println("Senha incorreta! Tente novamente.");
+            }
+        }
+
+        System.out.println("Senha correta! Acesso permitido.");
+
+        sc.close();
+    }
+}
+EXERCICIO 19
+public class Questao19 {
+    public static void main(String[] args) {
+        int numero = 1;
+
+        do {
+            System.out.println(numero);
+            numero++;
+        } while (numero <= 10);
+    }
+}
+EXERCICIO 20
+public class Questao20 {
+    public static void main(String[] args) {
+        int numero = 1;
+
+        do {
+            System.out.println(numero);
+            numero += 2;
+        } while (numero <= 19);
+    }
+}
+EXERCICIO 21
+public class Questao21 {
+    public static void main(String[] args) {
+        int numero = 5;
+
+        do {
+            System.out.println(numero);
+            numero--;
+        } while (numero >= 1);
+
+        System.out.println("Contagem finalizada!");
+    }
+}
+EXERCICIO 22
+import java.util.Scanner;
+
+public class Questao22 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número: ");
+        int numero = sc.nextInt();
+
+        int contador = 1;
+
+        do {
+            System.out.println(numero + " x " + contador + " = " + (numero * contador));
+            contador++;
+        } while (contador <= 10);
+
+        sc.close();
+    }
+}
+EXERCICIO 23
+import java.util.Scanner;
+
+public class Questao23 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int opcao;
+
+        do {
+            System.out.println("\n===== MENU =====");
+            System.out.println("1 - Cadastrar");
+            System.out.println("2 - Consultar");
+            System.out.println("3 - Sair");
+            System.out.print("Escolha uma opção: ");
+
+            opcao = sc.nextInt();
+
+            switch (opcao) {
+                case 1:
+                    System.out.println("Cadastro selecionado.");
+                    break;
+                case 2:
+                    System.out.println("Consulta selecionada.");
+                    break;
+                case 3:
+                    System.out.println("Saindo do sistema...");
+                    break;
+                default:
+                    System.out.println("Opção inválida.");
+            }
+
+        } while (opcao != 3);
+
+        sc.close();
+    }
+}
+EXERCICIO 24
+import java.util.Scanner;
+
+public class Questao24 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int numero;
+
+        do {
+            System.out.print("Digite um número positivo: ");
+            numero = sc.nextInt();
+
+            if (numero <= 0) {
+                System.out.println("Valor inválido! Tente novamente.");
+            }
+
+        } while (numero <= 0);
+
+        System.out.println("Número válido: " + numero);
+
+        sc.close();
+    }
+}
+EXERCICIO 25
+public class Questao25 {
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 100; i++) {
+            System.out.println(i);
+        }
+
+    }
+}
+EXERCICIO 26
+public class Questao26 {
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 50; i += 2) {
+            System.out.println(i);
+        }
+
+    }
+}
+EXERCICIO 27
+public class Questao27 {
+    public static void main(String[] args) {
+
+        for (int i = 20; i >= 0; i--) {
+            System.out.println(i);
+        }
+
+        System.out.println("Contagem finalizada!");
+    }
+}
+EXERCICIO 28
+import java.util.Scanner;
+
+public class Questao28 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número: ");
+        int numero = sc.nextInt();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(numero + " x " + i + " = " + (numero * i));
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 29
+import java.util.Scanner;
+
+public class Questao29 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Digite um número inteiro não negativo: ");
+        int numero = sc.nextInt();
+
+        if (numero < 0 || numero > 20) {
+            System.out.println("Número inválido. Digite um valor entre 0 e 20.");
+        } else {
+            long fatorial = 1;
+
+            for (int i = 1; i <= numero; i++) {
+                fatorial *= i;
+            }
+
+            System.out.println("O fatorial de " + numero + " é: " + fatorial);
+        }
+
+        sc.close();
+    }
+}
+EXERCICIO 30
+public class Questao30 {
+    public static void main(String[] args) {
+        int soma = 0;
+
+        for (int i = 2; i <= 100; i += 2) {
+            soma += i;
+        }
+
+        System.out.println("A soma dos números pares de 1 a 100 é: " + soma);
+    }
+}
+EXERCICIO 31
+public class Questao31 {
+    public static void main(String[] args) {
+
+        int[] numeros = {10, 20, 30, 40, 50};
+
+        for (int i = 0; i < numeros.length; i++) {
+            System.out.println(numeros[i]);
+        }
+
+    }
+}
+EXERCICIO 32
+public class Questao32 {
+    public static void main(String[] args) {
+
+        String[] nomes = {
+            "Pedro",
+            "João",
+            "Maria",
+            "Ana",
+            "Carlos"
+        };
+
+        for (int i = 0; i < nomes.length; i++) {
+            System.out.println(nomes[i]);
+        }
+
+    }
+}
+EXERCICIO 33
+public class Questao33 {
+    public static void main(String[] args) {
+
+        double[] notas = {7.0, 8.0, 9.0, 6.0, 10.0, 8.0};
+
+        double soma = 0;
+
+        for (int i = 0; i < notas.length; i++) {
+            soma += notas[i];
+        }
+
+        double media = soma / notas.length;
+
+        System.out.println("A média das notas é: " + media);
+    }
+}
+EXERCICIO 34
+public class Questao34 {
+    public static void main(String[] args) {
+
+        int[] numeros = {15, 8, 32, 45, 10, 27};
+
+        int maior = numeros[0];
+
+        for (int i = 1; i < numeros.length; i++) {
+            if (numeros[i] > maior) {
+                maior = numeros[i];
+            }
+        }
+
+        System.out.println("O maior número é: " + maior);
+    }
+}
+EXERCICIO 35
+public class Questao35 {
+    public static void main(String[] args) {
+
+        int[] numeros = {2, 5, 8, 11, 14, 17, 20, 23, 26, 30};
+
+        int quantidadePares = 0;
+
+        for (int i = 0; i < numeros.length; i++) {
+            if (numeros[i] % 2 == 0) {
+                quantidadePares++;
+            }
+        }
+
+        System.out.println("Quantidade de números pares: " + quantidadePares);
+    }
+}
+EXERCICIO 36
+public class Questao36 {
+    public static void main(String[] args) {
+
+        int[] numeros = {10, 20, 30, 40, 50};
+
+        // Alterando o terceiro elemento
+        numeros[2] = 100;
+
+        System.out.println("Array atualizado:");
+
+        for (int i = 0; i < numeros.length; i++) {
+            System.out.println(numeros[i]);
+        }
+
+    }
+}
+
